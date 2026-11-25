@@ -29,6 +29,7 @@ let
     "npm:pi-acp"
     "npm:pi-wayfinder-guard"
     "npm:pi-claude-bridge"
+    "npm:@alexanderfortin/pi-token-usage"
   ];
 
   # Removed on every machine at the next switch. Agent files the package
