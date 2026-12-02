@@ -47,12 +47,13 @@ nix/
 ├── profiles/
 │   ├── defaults.nix       # always applied — system settings, macOS defaults, core brews
 │   ├── work.nix           # work casks (Slack, Postman, Sequel Ace, Tunnelblick…)
-│   └── personal.nix       # personal casks (1Password, Cyberduck, Firefox…)
+│   └── personal.nix       # personal casks (Cyberduck, Signal…)
 ├── hosts/
 │   └── khara.nix          # machine-specific overrides (no profiles apply here)
 └── modules/
     ├── git.nix            # programs.git → ~/.config/git/config
     ├── npm-tools.nix      # global npm tools pinned to a Nix Node.js
+    ├── onepassword.nix    # ~/.1password/agent.sock → 1Password SSH agent socket
     ├── pi.nix             # pi packages + shared settings (npmCommand)
     ├── tmux.nix           # programs.tmux → ~/.config/tmux/tmux.conf
     ├── vim.nix            # programs.vim → ~/.vimrc
