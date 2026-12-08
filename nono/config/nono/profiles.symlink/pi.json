@@ -35,6 +35,7 @@
     "read": [
       "~/.asdf/",
       "~/node_modules",
+      "~/Library/Group Containers/JLMPQHK86H.com.culturedcode.ThingsMac",
       "~/.local/share/npm-tools"
     ],
     "write": [],
