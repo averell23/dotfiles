@@ -1,5 +1,5 @@
 ---
-name: zotero
+name: zotero-research
 description: Search and read the user's local Zotero library (items, collections, tags, notes, PDF full text) and produce citations or BibTeX. Use when the user mentions Zotero, their library, references, papers they've saved, citations, or bibliographies.
 ---
 
