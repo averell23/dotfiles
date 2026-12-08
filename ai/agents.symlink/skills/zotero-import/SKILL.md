@@ -7,7 +7,6 @@ description: Build a Zotero import folder (RIS file plus attached PDFs and other
 
 Create an import folder for the user to import new data into Zotero. The folder contains:
 
-
 ```
 <out>/
   import.ris        # one record per item, attachments as relative L1 paths
@@ -88,17 +87,19 @@ Never attach files the user didn't ask for, and never upload anything. Downloads
 
 ### 3. Build the export
 
-Build into a temporary folder, unless the user wants it elsewhere. Then report:
-
-- the item count
-- which items have files
-- which have metadata only, and why
-
+1. **Folder location**: If the current repo has a convention for such files, use it unless the user wants it elsewhere. Otherwise create a subfolder in `~/Downloads/agent-exports`.
+2. **Build the output** according to the instructions above
 
 ### 4. Provide import instructions
 
-- Tell the user the path to the **import folder**
+Give the user the following information:
+
+- **Tell the user the path to the import folder**
 - The user imports it with **File → Import… → A file → `import.ris`**. In the wizard they should choose **"Place imported collections and items into new collection"** and set file handling to **"Copy files to the Zotero storage folder"**. After that the import folder can be deleted.
+- **Report** the following:
+  - the item count
+  - which items have files
+  - which have metadata only, and why
 
 ## Notes
 

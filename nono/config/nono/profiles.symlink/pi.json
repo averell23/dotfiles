@@ -30,6 +30,7 @@
       "~/.pi",
       "~/.context-mode",
       "~/Library/Application Support/tea",
+      "~/Downloads/agent-exports",
       "$WORKDIR"
     ],
     "read": [
