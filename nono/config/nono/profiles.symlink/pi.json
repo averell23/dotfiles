@@ -43,7 +43,10 @@
     "allow_file": [],
     "read_file": [
       "~/.tool-versions",
-      "~/.dotfiles/pi/pi/agent/AGENTS.md.symlink"
+      "~/.dotfiles/pi/pi/agent/AGENTS.md.symlink",
+      "~/.ssh/known_hosts",
+      "~/.config/gh/config.yml",
+      "~/.config/gh/hosts.yml"
     ],
     "write_file": [],
     "unix_socket": [],
@@ -55,7 +58,9 @@
     "deny": [
       "$WORKDIR/.env"
     ],
-    "bypass_protection": [],
+    "bypass_protection": [
+      "~/.ssh/known_hosts"
+    ],
     "suppress_save_prompt": []
   },
   "network": {
