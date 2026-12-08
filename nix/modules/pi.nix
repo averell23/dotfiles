@@ -51,7 +51,6 @@ let
     implement = mattpocock "engineering/implement";
     pr = mattpocock "engineering/pr";
     prototype = mattpocock "engineering/prototype";
-    research = mattpocock "engineering/research";
     setup-matt-pocock-skills = mattpocock "engineering/setup-matt-pocock-skills";
     tdd = mattpocock "engineering/tdd";
     to-spec = mattpocock "engineering/to-spec";
