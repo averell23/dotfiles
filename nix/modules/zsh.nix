@@ -128,6 +128,10 @@ in
       # cd helpers
       cca = "cd $CODE_ROOT/averell23/$1";
       ccb = "cd $CODE_ROOT/betterplace/$1";
+      cdot = "cd $HOME/.dotfiles/$1";
+      cdown = "cd $HOME/Downloads/$1";
+      cdoc = "cd $HOME/Documents/$1";
+      # pi helpers
       nopi = ''
           local profile=pi
           # if $1 is given, and doesn't start with '-', treat it as
