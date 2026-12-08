@@ -18,7 +18,7 @@ Create an import folder for the user to import new data into Zotero. The folder 
 Work in these phases:
 
 1. Collect sources
-2. Collect files for the sources. May require user interaction
+2. Collect files for the sources. May require user interaction.
 3. Build the export
 4. Provide import instructions
 
@@ -79,8 +79,12 @@ Only add sources that aren't yet in zotero. If you can't check, tell the user.
 Try to find an PDF or HTML file for each source.
 
 1. **Check for existing files**. If there is an existing file in the current context or project, attach it.
-2. **Ask the user if they want to download open access papers**. If yes, try theopen-access PDF with `download`. Check the DOI landing page, PubMed Central (`…/pmc/articles/PMCxxxx/pdf/`) or the publisher's PDF link. Do not attempt automatic downloads for commercial publishers like Springer, only open-access sites. If it says "not a PDF", the paper is probably paywalled.
-3. **For paywalled papers and other unavailable files:** Ask if the user can provide them. Give the user a list. Include identifiers (e.g. DOI). Name a location to put the files.
+2. **Ask the user if they want to download open access papers**. If yes, try theopen-access PDF with `download`. Check the DOI landing page, PubMed Central (`…/pmc/articles/PMCxxxx/pdf/`) or the publisher's PDF link. Don't attempt to download paywalled content. If it says "not a PDF", the paper is probably paywalled.
+3. **For paywalled papers and other unavailable files:** 
+  - Ask if the user can provide the files. 
+  - Give the user a list. Include identifiers (e.g. DOI) and links, if you have them. 
+  - Name a location to put the files. 
+  - The user can use any file name, don't require files to be renamed.
 4. **Web pages / laws / grey literature:** attach a saved copy if one exists (HTML, PDF, or clipping Markdown via `clip --attach`).
 
 Never attach files the user didn't ask for, and never upload anything. Downloads use only public URLs and DOIs.
@@ -105,4 +109,4 @@ Give the user the following information:
 
 - Zotero's RIS import resolves relative `L1` paths against the location of `import.ris`, so keep `import.ris` and `files/` together.
 - Author strings in Vancouver style (`Allen E, Singh K`) and in `Last, First` form are recognised by `clip`. Check the result for organisations and odd names.
-- If downloads fail with network errors inside a sandbox, the host may be blocked. Report it instead of retrying blindly.
+- Don't retry downloads more than twice. Don't attempt to circumvent bot blocks.

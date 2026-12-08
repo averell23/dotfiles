@@ -95,6 +95,12 @@
   },
   "hooks": {},
   "session_hooks": {},
+  "open_urls": {
+    "allow_origins": [
+      "https://pmc.ncbi.nlm.nih.gov"
+    ],
+    "allow_localhost": false
+  },
   "rollback": {
     "exclude_patterns": [],
     "exclude_globs": []
