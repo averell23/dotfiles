@@ -6,6 +6,7 @@
   ];
   homebrew.casks = [
     "balenaetcher"
+    "calibre"
     "claude"
     "cyberduck"    # file transfer
     "cryptomator"
